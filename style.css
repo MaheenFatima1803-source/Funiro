@@ -1,0 +1,115 @@
+.custom-outline-btn {
+    color: #B88E2F !important;
+    border-color: #B88E2F !important;
+}
+
+/* Hover effect (Optional): Jab user button par mouse le jaye */
+.custom-outline-btn:hover {
+    background-color: #B88E2F !important;
+    color: #ffffff !important;
+    border-color: #B88E2F !important;
+}
+    .bg-inspiration {
+      background-image: url('images/BG.png');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    /* Specific custom theme color requested for the button */
+    .btn-theme {
+      background-color: #B88E2F !important;
+      color: #fff !important;
+      border: none;
+    }
+    .btn-theme:hover {
+      background-color: #9E7927 !important;
+      color: #fff !important;
+    }
+.furniture-section {
+    text-align: center;
+    padding: 60px 20px;
+    font-family: sans-serif;
+    background-color: #fcf8f3; /* Optional: Original template background color */
+}
+
+.furniture-section p {
+    color: #616161;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.furniture-section h1 {
+    color: #3a3a3a;
+    font-size: 40px;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+/* Master Collage Grid Configuration */
+.furniture-collage {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 100px;
+    gap: 16px; /* Images ke darmiyan ka barabar gap */
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* Base Image Handling */
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Images ko distort ya stretch nahi hone deta */
+    display: block;
+}
+
+/* Choti-Bari layout sizing ke mutabiq positioning */
+.item-1 { grid-column: span 3; grid-row: span 3; }
+.item-2 { grid-column: span 4; grid-row: span 2; }
+.item-3 { grid-column: span 5; grid-row: span 4; } /* Sab se bari feature image */
+.item-4 { grid-column: span 3; grid-row: span 2; } /* Choti image */
+.item-5 { grid-column: span 4; grid-row: span 3; } /* Medium vertical image */
+.item-6 { grid-column: span 5; grid-row: span 2; } /* Wide horizontal image */
+.item-7 { grid-column: span 3; grid-row: span 2; } /* Akhri choti image */
+
+/* Mobile view ke liye responsive setup */
+@media (max-width: 768px) {
+    .furniture-collage {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 150px;
+    }
+    .grid-item {
+        grid-column: span 1 !important;
+        grid-row: span 1 !important;
+    }
+}
+ .contact-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+  }
+  .contact-item {
+    display: flex;
+    align-items: flex-start; 
+    gap: 15px; 
+  }
+  .contact-icon {
+    width: 24px; 
+    height: auto;
+    object-fit: contain;
+    margin-top: 5px; 
+  }
+
+  .contact-text h1 {
+    font-size: 18px;
+    margin: 0 0 5px 0;
+  }
+
+  .contact-text p {
+    margin: 0;
+    font-size: 14px;
+    color: #555; 
+    line-height: 1.5;
+  }
